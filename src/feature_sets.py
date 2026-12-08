@@ -49,7 +49,7 @@ HGB_RATIO_FEATURE = "HGB_adult_ratio"
 def add_hgb_ratio(df: pd.DataFrame) -> pd.DataFrame:
     """Add derived fetal-to-adult haemoglobin ratio (HGB_A / (HGB_A + HGB_F + HGB_F1)).
 
-    Suggested by Steven Hawken: this proportion captures the fetal-to-adult haemoglobin
+    sensitivity analysis: this proportion captures the fetal-to-adult haemoglobin
     transition and was found to be more predictive than the individual peak percentages alone
     in previous studies. Equivalent to HGB___A / (HGB___A + HGB___F_F1) since HGB___F_F1
     is the pre-computed sum of HGB___F and HGB___F1.
